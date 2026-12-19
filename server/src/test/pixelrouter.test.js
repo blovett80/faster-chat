@@ -33,8 +33,8 @@ test("Pixel Router verifies the receipt and never repeats an uncertain POST", as
         Uint8Array.from(
           url.endsWith(".png")
             ? [137, 80, 78, 71, 13, 10, 26, 10]
-            : [0, 0, 0, 24, 102, 116, 121, 112],
-        ),
+            : [0, 0, 0, 24, 102, 116, 121, 112]
+        )
       );
     }
     assert.equal(headers.get("authorization"), "Bearer " + key);
